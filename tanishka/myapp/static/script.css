@@ -1,0 +1,58 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: black;
+}
+
+.box {
+  background: white;
+  width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid whitesmoke;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input, select {
+  width: 100%;
+  padding: 6px;
+  margin-top: 4px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 8px 20px;
+  background-color: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: lightblue;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid grey;
+  padding: 6px;
+  text-align: left;
+}
+
+#msg {
+  color: greenyellow;
+}
